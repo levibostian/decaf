@@ -35,7 +35,7 @@ jobs:
 
     - name: Annotate failed tests
       if: always() # Run with test/lint failures.
-      uses: granodigital/report-annotate@2eb4825bda241ef9a378669f1e7a3615d0be4d5d # v3.4.0
+      uses: granodigital/report-annotate@cae1547afba46cd3572dd65d1326a623c30d22c1 # v3.4.1
       with:
         reports: |
           junit|reports/junit.xml
