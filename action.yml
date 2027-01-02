@@ -70,7 +70,7 @@ runs:
 
     - name: Set up Deno
       if: ${{ inputs.compile_binary == 'true' }}
-      uses: jdx/mise-action@a5ec3d509d64a7ab52a24d42140b1d69468bb72d # v5
+      uses: jdx/mise-action@bc30249b41c81d3b2b854c6d75811b645312ae9f # v5
 
     # compile binary and put into a location in PATH. the path matches what's in the ./install script.
     - name: Compile binary
